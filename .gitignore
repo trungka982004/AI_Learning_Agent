@@ -1,0 +1,8 @@
+.env
+aiagent/Lib
+aiagent/Scripts
+aiagent/pyvenv.cfg
+aiagent/Include
+aiagent/Lib64
+aiagent/share
+aiagent/pyvenv.cfg
